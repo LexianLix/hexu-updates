@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "applicationId": "app.xiaoman.nufe_xiaoman",
-  "versionCode": 21,
-  "versionName": "0.7.5",
-  "apk": "https://github.com/LexianLix/hexu-updates/releases/download/v0.7.5/hexu-v0.7.5-android-arm64-v8a.apk",
-  "bytes": 38853107,
-  "sha256": "e15bcbf448a1be990cc3b3e92e3f48aa34f4a938af704f136733657a7dbd6726",
-  "notes": "第二课堂、校园卡和宿舍电费恢复禾序内的校方教务入口。资料支持系统选文件、分享、点赞、评论和投稿审核。"
+  "versionCode": 22,
+  "versionName": "0.7.6",
+  "apk": "https://github.com/LexianLix/hexu-updates/releases/download/v0.7.6/hexu-v0.7.6-android-arm64-v8a.apk",
+  "bytes": 40847624,
+  "sha256": "db011004bab13e51d592f6d203230eee9d01dde5c6599324696e33f6395aeba0",
+  "notes": "新增上课胶囊、桌面快捷方式、蓝牙近场交换和本人学习通签到。新增玻璃异常保护、窗口亮度恢复与本机加密续登。"
 }
